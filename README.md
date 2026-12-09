@@ -98,13 +98,6 @@ Spatial reconstruction filters the HDR scene before bloom and the display transf
 
 The test runner uses an Apple silicon login session with GPU access. The benchmark suite writes JSON distributions for ten scenarios and two controlled reconstruction comparisons.
 
-- [Architecture and storage](docs/ARCHITECTURE.md)
-- [Volume integration and lighting](docs/RENDERING.md)
-- [Test coverage and executed commands](docs/TESTING.md)
-- [Performance results and methodology](docs/PERFORMANCE.md)
-- [Next engineering work](docs/FUTURE_WORK.md)
-- [GitHub Pages source](docs/index.html) and [publishing guide](docs/PUBLISHING.md)
-
 ## Current limits
 
 The flow model uses artist-directed forcing and static ground and prop boundaries. The signed-distance field resolves larger props at the local grid spacing. Independent grids couple optically when they overlap. Reprojection uses one representative depth and velocity per ray, so several layers of moving smoke can limit clean history. HDR lighting is tone-mapped to an sRGB drawable. The build script ad-hoc signs the local app. The Command Line Tools build, native launch, and GPU runs were verified on the M2 Max.
