@@ -1,0 +1,9 @@
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.gputrace
+*.gputrace.zip
+*.dSYM/
+*.app/
