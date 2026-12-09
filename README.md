@@ -5,6 +5,12 @@ Pyroclast is a **real-time volumetric 'smoke sim' for Apple Silicon**. It simula
 <img width="1440" height="900" alt="fireball" src="https://github.com/user-attachments/assets/3c382911-3513-4a31-8138-6cb1f41f2a44" />
 
 
+
+https://github.com/user-attachments/assets/6ee0b16e-76b0-4a09-8136-cb6cf3067683
+
+
+
+
 ## What you can explore
 
 | Feature | What happens in the viewport |
