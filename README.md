@@ -2,6 +2,9 @@
 
 Pyroclast is a **real-time volumetric 'smoke sim' for Apple Silicon**. It simulates and lights evolving fire, smoke, and dust on the GPU. An interactive SwiftUI viewport lets you place bursts in a test range, fly through the plume, and inspect how it renders.
 
+<img width="1440" height="900" alt="fireball" src="https://github.com/user-attachments/assets/3c382911-3513-4a31-8138-6cb1f41f2a44" />
+
+
 ## What you can explore
 
 | Feature | What happens in the viewport |
